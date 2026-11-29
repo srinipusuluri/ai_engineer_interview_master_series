@@ -82,6 +82,38 @@ A toolkit for principal-level interviews: leadership, strategy, deep-dive techni
  
 ---
  
+## 🛠️ Day-to-Day Ops by Role
+
+### 🏛️ AI Architect
+- Translate business problems into AI solution designs: pick models, retrieval, data, and integration patterns
+- Run architecture reviews and write design docs / ADRs (build vs. buy, model and vendor choices)
+- Define standards for security, governance, data privacy, and responsible AI
+- Partner with data, platform, and security teams on roadmaps and dependencies
+- Track cost, latency, and quality across the stack; mentor engineers on patterns
+
+### 🧩 AI Systems Designer
+- Design end-to-end systems: data pipelines, training/fine-tuning, inference serving, and agent orchestration
+- Set SLOs for latency, throughput, availability, and cost per request; plan capacity and scaling
+- Build evaluation harnesses, offline/online metrics, and regression suites for model and prompt changes
+- Monitor drift, hallucination rates, and failures; lead incident response and postmortems
+- Review rollouts: canaries, A/B tests, fallbacks, and rollback plans
+
+### 🏗️ AI Solutions Architect
+- Run discovery with customers and stakeholders to scope use cases and success criteria
+- Build proof-of-concepts and reference architectures (LLM platforms, RAG, cloud deployment)
+- Present technical designs, handle security and compliance questions, and size cost and trade-offs
+- Support sales and delivery teams through RFPs, workshops, and implementation handoff
+- Gather field feedback and feed it back to product and engineering
+
+### 🧰 Principal AI Engineer / Architect
+- Set technical strategy and multi-year direction across several teams or products
+- Make and defend high-stakes calls: platform bets, build-vs-buy, risk and investment trade-offs
+- Unblock hard technical problems and review the most critical designs and code
+- Mentor senior engineers, grow technical leaders, and raise the hiring bar
+- Communicate with executives: translate technical trade-offs into business impact
+
+---
+
 ## 🗺️ Suggested Study Path
  
 ```text
