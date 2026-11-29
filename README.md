@@ -84,42 +84,44 @@ A toolkit for principal-level interviews: leadership, strategy, deep-dive techni
  
 ## 🛠️ Day-to-Day Ops by Role
 
+Each line: **what you do** → *technique used*
+
 ### 🏛️ AI Engineer & Architect
 
 **AI Engineer (5–10 years)**
-- Build and ship AI features end to end: RAG pipelines, prompts, tool/agent integrations, and APIs
-- Write production code, tests, and evals; own services on-call and fix quality, latency, and cost issues
-- Implement designs from architects; take part in code and design reviews
-- Run experiments, compare models, and tune retrieval, chunking, and prompts
-- Maintain data pipelines, CI/CD, monitoring, and dashboards for the AI stack
+- Build and ship AI features end to end → *RAG pipelines, prompt engineering, tool calling, REST/gRPC APIs*
+- Write production code, tests, and evals; own on-call → *unit/integration tests, LLM-as-judge evals, tracing and alerting*
+- Implement designs from architects; join code and design reviews → *pull-request reviews, design-doc feedback, reference implementations*
+- Run experiments and compare models → *A/B tests, offline benchmarks, chunking and retrieval tuning, prompt iteration*
+- Maintain pipelines, CI/CD, and dashboards → *ETL/ELT, vector index refresh, GitHub Actions, observability dashboards*
 
 **AI Architect (10+ years)**
-- Translate business problems into AI solution designs: pick models, retrieval, data, and integration patterns
-- Run architecture reviews and write design docs / ADRs (build vs. buy, model and vendor choices)
-- Define standards for security, governance, data privacy, and responsible AI
-- Partner with data, platform, and security teams on roadmaps and dependencies
-- Track cost, latency, and quality across the stack; mentor engineers on patterns
+- Translate business problems into AI solution designs → *use-case scoping, pattern selection (RAG, agents, fine-tuning), reference architectures*
+- Run architecture reviews and write design docs → *ADRs, build-vs-buy matrices, trade-off analysis, threat modeling*
+- Define standards for security, governance, and responsible AI → *guardrails, PII redaction, access controls, model risk reviews, policy-as-code*
+- Partner with data, platform, and security teams → *roadmapping, dependency mapping, RACI, capability maturity models*
+- Track cost, latency, and quality across the stack → *token/cost budgets, caching, model routing, SLO dashboards; mentoring through pairing and brown-bags*
 
 ### 🧩 AI Systems Designer
-- Design end-to-end systems: data pipelines, training/fine-tuning, inference serving, and agent orchestration
-- Set SLOs for latency, throughput, availability, and cost per request; plan capacity and scaling
-- Build evaluation harnesses, offline/online metrics, and regression suites for model and prompt changes
-- Monitor drift, hallucination rates, and failures; lead incident response and postmortems
-- Review rollouts: canaries, A/B tests, fallbacks, and rollback plans
+- Design end-to-end systems → *data flow diagrams, event-driven pipelines, inference serving (batching, streaming), agent orchestration*
+- Set SLOs and plan capacity → *load testing, autoscaling, queueing, GPU/CPU capacity modeling, cost-per-request analysis*
+- Build evaluation harnesses → *golden datasets, offline/online metrics, regression suites, human review loops*
+- Monitor drift and failures; lead incident response → *drift detection, hallucination tracking, runbooks, blameless postmortems*
+- Review rollouts → *canary releases, shadow traffic, A/B tests, feature flags, rollback plans*
 
 ### 🏗️ AI Solutions Architect
-- Run discovery with customers and stakeholders to scope use cases and success criteria
-- Build proof-of-concepts and reference architectures (LLM platforms, RAG, cloud deployment)
-- Present technical designs, handle security and compliance questions, and size cost and trade-offs
-- Support sales and delivery teams through RFPs, workshops, and implementation handoff
-- Gather field feedback and feed it back to product and engineering
+- Run discovery with customers and stakeholders → *requirements workshops, stakeholder interviews, success-metric definition*
+- Build proof-of-concepts and reference architectures → *rapid prototyping, RAG/LLM platform templates, cloud landing-zone patterns*
+- Present designs and handle security and compliance questions → *architecture diagrams, security questionnaires, data-residency and privacy reviews, TCO and cost modeling*
+- Support sales and delivery through RFPs and handoff → *solution proposals, demo scripts, statements of work, implementation runbooks*
+- Feed field feedback to product and engineering → *feature-request triage, win/loss analysis, customer-advisory input*
 
 ### 🧰 Principal AI Engineer / Architect
-- Set technical strategy and multi-year direction across several teams or products
-- Make and defend high-stakes calls: platform bets, build-vs-buy, risk and investment trade-offs
-- Unblock hard technical problems and review the most critical designs and code
-- Mentor senior engineers, grow technical leaders, and raise the hiring bar
-- Communicate with executives: translate technical trade-offs into business impact
+- Set technical strategy across teams → *technology radar, multi-year roadmaps, platform vs. product investment framing*
+- Make and defend high-stakes calls → *RFCs, decision records, risk registers, build-vs-buy and ROI analysis*
+- Unblock hard technical problems and review critical designs → *deep-dive reviews, spike/prototype work, failure-mode analysis*
+- Mentor senior engineers and raise the hiring bar → *structured interview loops, sponsorship, tech-lead coaching, career ladders*
+- Communicate with executives → *business-case narratives, one-page briefs, risk/impact framing, quarterly technical reviews*
 
 ---
 
