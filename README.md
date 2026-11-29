@@ -18,8 +18,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-🏛️ AI Architect Interview Prep
-**Complete Prep Guide**
+🏛️ AI Architect Interview Prep - Complete Prep Guide
  
 End-to-end preparation for AI architect interviews: core concepts, design patterns, and mock-interview practice.
  
@@ -30,8 +29,7 @@ End-to-end preparation for AI architect interviews: core concepts, design patter
  
 </td>
 <td width="50%" valign="top">
- 🧩 AI Systems Design
-**1000 Interview Questions**
+🧩 AI Systems Design - 1000 Interview Questions**
  
 System design questions for AI and ML systems: inference serving, pipelines, agents, evaluation, scaling and reliability.
  
@@ -44,8 +42,7 @@ System design questions for AI and ML systems: inference serving, pipelines, age
 </tr>
 <tr>
 <td width="50%" valign="top">
- 🏗️ AI Solutions Architect
-**1000 Questions**
+🏗️ AI Solutions Architect - 1000 Questions**
  
 Scenario-based questions for AI Solutions Architect roles: LLM platforms, RAG, cloud architecture, security and cost trade-offs.
  
@@ -56,8 +53,7 @@ Scenario-based questions for AI Solutions Architect roles: LLM platforms, RAG, c
  
 </td>
 <td width="50%" valign="top">
- 🧰 Principal AI Interview Toolkit
-**Frameworks & Playbooks**
+🧰 Principal AI Interview Toolkit - Frameworks & Playbooks
  
 A toolkit for principal-level interviews: leadership, strategy, deep-dive technical rounds, and storytelling frameworks.
  
