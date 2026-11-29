@@ -84,7 +84,16 @@ A toolkit for principal-level interviews: leadership, strategy, deep-dive techni
  
 ## 🛠️ Day-to-Day Ops by Role
 
-### 🏛️ AI Architect
+### 🏛️ AI Engineer & Architect
+
+**AI Engineer (5–10 years)**
+- Build and ship AI features end to end: RAG pipelines, prompts, tool/agent integrations, and APIs
+- Write production code, tests, and evals; own services on-call and fix quality, latency, and cost issues
+- Implement designs from architects; take part in code and design reviews
+- Run experiments, compare models, and tune retrieval, chunking, and prompts
+- Maintain data pipelines, CI/CD, monitoring, and dashboards for the AI stack
+
+**AI Architect (10+ years)**
 - Translate business problems into AI solution designs: pick models, retrieval, data, and integration patterns
 - Run architecture reviews and write design docs / ADRs (build vs. buy, model and vendor choices)
 - Define standards for security, governance, data privacy, and responsible AI
