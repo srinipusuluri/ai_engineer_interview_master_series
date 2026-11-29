@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Engineer Interview Master Series</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: single readable column, README order; tracks in a 2-up grid, tables for reference. */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --ink:#14202e; --muted:#5a6878; --line:#dde2e9;
+  --accent:#0b6b5f; --accent-soft:#e1f2ef;
+  --display:"Fraunces",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f161e; --surface:#17212c; --ink:#e7edf3; --muted:#9aa9b9; --line:#27343f; --accent:#4cc4b0; --accent-soft:#16332f; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0f161e; --surface:#17212c; --ink:#e7edf3; --muted:#9aa9b9; --line:#27343f; --accent:#4cc4b0; --accent-soft:#16332f; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 64px}
+header{padding:56px 0 28px;border-bottom:1px solid var(--line)}
+.kicker{font:500 13px var(--mono);color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+h1{font:700 clamp(32px,6vw,52px)/1.08 var(--display);margin:10px 0 14px;text-wrap:balance}
+.lede{font-size:19px;color:var(--muted);max-width:60ch;margin:0 0 22px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.badges li{font:500 13px var(--mono);padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-size:14px}
+h2{font:700 28px/1.2 var(--display);margin:48px 0 6px;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 18px}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.track{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.track .n{font:500 12px var(--mono);color:var(--muted)}
+.track h3{margin:0;font:600 18px/1.3 var(--body)}
+.track p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.track .count{font:600 13px var(--mono);color:var(--accent)}
+.btn{align-self:flex-start;text-decoration:none;font-weight:600;font-size:14px;padding:7px 14px;border-radius:7px;background:var(--accent);color:var(--bg)}
+.btn:hover{filter:brightness(1.1)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+td:first-child{font-family:var(--mono);color:var(--muted);width:40px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tabs button{font:500 14px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.role{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 18px}
+.role h4{margin:16px 0 4px;font:600 13px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.04em}
+.role ul{margin:0 0 10px;padding:0;list-style:none}
+.role li{padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr;gap:2px}
+.role li:last-child{border-bottom:0}
+.role li b{font-weight:600}
+.role li span{color:var(--muted);font-size:14.5px}
+.path{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:0}
+.path li{counter-increment:s;position:relative;padding:4px 0 22px 52px}
+.path li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font:600 15px/34px var(--mono);text-align:center}
+.path li::after{content:"";position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:var(--line)}
+.path li:last-child::after{display:none}
+.path b{display:block}
+.path span{color:var(--muted);font-size:15px}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.group{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.group.wide{grid-column:1/-1}
+.group h3{margin:0 0 8px;font:600 16px var(--body)}
+.group ul{margin:0;padding-left:18px;font-size:15px}
+.group li{margin:4px 0}
+.about{background:var(--accent-soft);border-radius:10px;padding:18px 20px;margin-top:12px}
+footer{margin-top:40px;text-align:center;color:var(--muted)}
+@media (max-width:640px){.tracks,.groups{grid-template-columns:1fr}header{padding-top:36px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Interview prep hub</div>
+  <h1>AI Engineer Interview Master Series</h1>
+  <p class="lede">One place for AI interview preparation: architecture, system design, solutions architecture and principal-level toolkits. Pick a track and start practicing.</p>
+  <ul class="badges">
+    <li>4 resources</li>
+    <li>2000+ questions</li>
+    <li>Hosted on GitHub Pages</li>
+    <li>Level: Senior to Principal</li>
+  </ul>
+  <nav class="toc" aria-label="Contents">
+    <a href="#tracks">Tracks</a><a href="#links">Quick links</a><a href="#roles">Day-to-day by role</a><a href="#path">Study path</a><a href="#courses">Udemy courses</a><a href="#author">Author</a>
+  </nav>
+</header>
+
+<section id="tracks">
+  <h2>Navigate the series</h2>
+  <p class="sub">Four tracks, each with its own site.</p>
+  <div class="tracks">
+    <article class="track"><span class="n">Track 1</span><h3>AI Engineer / Architect Interview Prep</h3><span class="count">830 Q&amp;A</span><p>End-to-end preparation for AI architect interviews: core concepts, design patterns and mock-interview practice.</p><a class="btn" href="https://srinipusuluri.github.io/ai_architect_interview_prep/">Open guide</a></article>
+    <article class="track"><span class="n">Track 2</span><h3>AI Systems Design</h3><span class="count">1000 questions</span><p>System design for AI and ML systems: inference serving, pipelines, agents, evaluation, scaling and reliability.</p><a class="btn" href="https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/">Open guide</a></article>
+    <article class="track"><span class="n">Track 3</span><h3>AI Solutions Architect</h3><span class="count">1000 questions</span><p>Scenario-based questions for solutions architect roles: LLM platforms, RAG, cloud architecture, security and cost trade-offs.</p><a class="btn" href="https://srinipusuluri.github.io/ai-solutions-architect-1000-questions/">Open guide</a></article>
+    <article class="track"><span class="n">Track 4</span><h3>Principal AI Interview Toolkit</h3><span class="count">80 scenarios</span><p>Frameworks and playbooks for principal-level interviews: leadership, strategy, deep-dive technical rounds and storytelling.</p><a class="btn" href="https://srinipusuluri.github.io/principal_ai_interview_toolkit/">Open toolkit</a></article>
+  </div>
+</section>
+
+<section id="links">
+  <h2>Quick links</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>#</th><th>Resource</th><th>Focus</th><th>Link</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>AI Engineer/Architect Interview Prep</td><td>End-to-end prep</td><td><a href="https://srinipusuluri.github.io/ai_architect_interview_prep/">Open</a></td></tr>
+      <tr><td>2</td><td>AI Systems Design: 1000 Questions</td><td>System design</td><td><a href="https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/">Open</a></td></tr>
+      <tr><td>3</td><td>AI Solutions Architect: 1000 Questions</td><td>Architecture scenarios</td><td><a href="https://srinipusuluri.github.io/ai-solutions-architect-1000-questions/">Open</a></td></tr>
+      <tr><td>4</td><td>Principal AI Interview Toolkit</td><td>Principal-level frameworks</td><td><a href="https://srinipusuluri.github.io/principal_ai_interview_toolkit/">Open</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="roles">
+  <h2>Day-to-day ops by role</h2>
+  <p class="sub">Each line: what you do, then the technique you use.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="role" id="rolebody" role="tabpanel"></div>
+</section>
+
+<section id="path">
+  <h2>Suggested study path</h2>
+  <p class="sub">Work through the tracks in this order.</p>
+  <ol class="path">
+    <li><b>AI Architect Interview Prep</b><span>Build the foundations.</span></li>
+    <li><b>AI Systems Design (1000 Q)</b><span>Practice end-to-end design.</span></li>
+    <li><b>AI Solutions Architect (1000 Q)</b><span>Drill architecture scenarios.</span></li>
+    <li><b>Principal AI Interview Toolkit</b><span>Polish leadership and strategy.</span></li>
+  </ol>
+</section>
+
+<section id="courses">
+  <h2>Udemy courses</h2>
+  <p class="sub">Practice courses that go with this series.</p>
+  <div class="groups" id="groups"></div>
+</section>
+
+<section id="author">
+  <h2>About the author</h2>
+  <div class="about"><b>Srini Pusuluri</b>, Senior Salesforce Architect and AI/CRM specialist. <a href="https://github.com/srinipusuluri">GitHub</a> · <a href="https://www.linkedin.com/in/pusulurisrinivasa">LinkedIn</a></div>
+</section>
+
+<footer><p>If this helps you, give the <a href="https://github.com/srinipusuluri/ai_engineer_interview_master_series">repo</a> a star.</p></footer>
+</div>
+
+<script>
+var ROLES=[
+{n:"AI Engineer & Architect",s:[
+ ["AI Engineer (5–10 years)",[
+  ["Build and ship AI features end to end","RAG pipelines, prompt engineering, tool calling, REST/gRPC APIs"],
+  ["Write production code, tests and evals; own on-call","Unit/integration tests, LLM-as-judge evals, tracing and alerting"],
+  ["Implement designs from architects; join code and design reviews","Pull-request reviews, design-doc feedback, reference implementations"],
+  ["Run experiments and compare models","A/B tests, offline benchmarks, chunking and retrieval tuning, prompt iteration"],
+  ["Maintain pipelines, CI/CD and dashboards","ETL/ELT, vector index refresh, GitHub Actions, observability dashboards"]]],
+ ["AI Architect (10+ years)",[
+  ["Translate business problems into AI solution designs","Use-case scoping, pattern selection (RAG, agents, fine-tuning), reference architectures"],
+  ["Run architecture reviews and write design docs","ADRs, build-vs-buy matrices, trade-off analysis, threat modeling"],
+  ["Define standards for security, governance and responsible AI","Guardrails, PII redaction, access controls, model risk reviews, policy-as-code"],
+  ["Partner with data, platform and security teams","Roadmapping, dependency mapping, RACI, capability maturity models"],
+  ["Track cost, latency and quality across the stack","Token/cost budgets, caching, model routing, SLO dashboards; mentoring through pairing and brown-bags"]]]]},
+{n:"AI Systems Designer",s:[["",[
+  ["Design end-to-end systems","Data flow diagrams, event-driven pipelines, inference serving (batching, streaming), agent orchestration"],
+  ["Set SLOs and plan capacity","Load testing, autoscaling, queueing, GPU/CPU capacity modeling, cost-per-request analysis"],
+  ["Build evaluation harnesses","Golden datasets, offline/online metrics, regression suites, human review loops"],
+  ["Monitor drift and failures; lead incident response","Drift detection, hallucination tracking, runbooks, blameless postmortems"],
+  ["Review rollouts","Canary releases, shadow traffic, A/B tests, feature flags, rollback plans"]]]]},
+{n:"AI Solutions Architect",s:[["",[
+  ["Run discovery with customers and stakeholders","Requirements workshops, stakeholder interviews, success-metric definition"],
+  ["Build proof-of-concepts and reference architectures","Rapid prototyping, RAG/LLM platform templates, cloud landing-zone patterns"],
+  ["Present designs and handle security and compliance questions","Architecture diagrams, security questionnaires, data-residency and privacy reviews, TCO and cost modeling"],
+  ["Support sales and delivery through RFPs and handoff","Solution proposals, demo scripts, statements of work, implementation runbooks"],
+  ["Feed field feedback to product and engineering","Feature-request triage, win/loss analysis, customer-advisory input"]]]]},
+{n:"Principal AI Engineer / Architect",s:[["",[
+  ["Set technical strategy across teams","Technology radar, multi-year roadmaps, platform vs. product investment framing"],
+  ["Make and defend high-stakes calls","RFCs, decision records, risk registers, build-vs-buy and ROI analysis"],
+  ["Unblock hard technical problems and review critical designs","Deep-dive reviews, spike/prototype work, failure-mode analysis"],
+  ["Mentor senior engineers and raise the hiring bar","Structured interview loops, sponsorship, tech-lead coaching, career ladders"],
+  ["Communicate with executives","Business-case narratives, one-page briefs, risk/impact framing, quarterly technical reviews"]]]]}
+];
+var U="https://www.udemy.com/course/";
+var COURSES=[
+["AI Architect, Systems Design & Principal",[
+ ["AI Solution Architect Interview Questions 500+ Basic Level","ai_architecture_part_a/"],
+ ["AI Solution Architect Interview Questions 450 Expert Level","ai_architecture_part_b/"],
+ ["1000 AI System Design Interview Questions","1000-ai-system-design-interview-questions/"],
+ ["Principal AI Engineer & Architect Interview Q&A","principal-ai-engineer-architect-interview-qa/"]]],
+["Data & AI Role Interviews",[
+ ["AI/ML Engineer Interview Mastery: 1000+ Practice Questions","aiml-engineer-interview-mastery-1000-practice-questions/"],
+ ["Data Architect Interview Mastery: 1000+ Practice Questions","data-architect-interview-mastery-1000-practice-questions/"],
+ ["Data Engineer Interview Mastery: 1000+ Practice Questions","data-engineer-interview-mastery-1000-practice-questions/"],
+ ["Data Scientist Interview Mastery: 1000+ Practice Questions","data-scientist-interview-mastery-1000-practice-questions/"],
+ ["Data Analyst Interview Mastery: 1000+ Practice Questions","data-analyst-interview-mastery-1000-practice-questions/"],
+ ["1500+ Data & AI FAANG Interview Questions","1500-data-ai-faang-interview-questions/"],
+ ["AI Security Engineer Interview Mastery","ai-security-engineer-interview-mastery/"],
+ ["AI Product Manager Interview Mastery","ai-product-manager-interview-mastery/"]]],
+["Company-Specific Prep",[
+ ["Amazon AI Interview Mastery: 360+ Practice Questions","amazon-ai-interview-mastery-360-practice-questions/"],
+ ["Google AI/ML Interview Mastery: 360+ Practice Questions","google-aiml-interview-mastery-360-practice-questions/"],
+ ["OpenAI Interview Prep: 100 Practice Q&A for All Roles","openai-interview-prep-100-practice-qa-for-all-roles/"],
+ ["Anthropic Interview Prep: 100 Practice Q&A for All Roles","anthropic-interview-prep-100-practice-qa-for-all-roles/"],
+ ["NVIDIA Interview Prep: 100 Practice Q&A for All Roles","nvidia-interview-prep-100-practice-qa-for-all-roles/"],
+ ["TCS NQT Placement Mastery: 360+ Practice Questions","tcs-nqt-placement-mastery-360-practice-questions-mock-te/"],
+ ["Infosys Placement Mastery: 360+ Practice Questions","infosys-placement-mastery-360-practice-questions/"]]],
+["Topic Deep-Dives",[
+ ["MCP Interview Questions: 100 Practice Questions & Answers","mcp-interview-questions-100-practice-questions-answers/"],
+ ["RAG Interview Questions: 100 Practice Questions & Answers","rag-interview-questions-100-practice-questions-answers/"],
+ ["Machine Learning Basics: 100 Practice Questions & Answers","machine-learning-basics-100-practice-questions-answers/"]]],
+["Claude Certification Practice",[
+ ["Claude Certified Associate Foundations (CCAO-F) - Practice","claude-certified-associate-foundations-ccao-f/"],
+ ["Claude Certified Developer Foundations (CCDV-F) - Practice","claude-certified-developer-foundations-ccdv-f-f/"],
+ ["Claude Certified Architect – Foundations (CCAR-F) - Practice","claude-certified-architect-foundations-ccar-f-u/"],
+ ["Claude Certified Architect Professional (CCAP-P) - Practice","claude-certified-architect-professional-ccap-p/"]]],
+["For Students & Teens",[
+ ["AI for High Schoolers: ML, Deep Learning, NLP & LLMs","ai-for-high-schoolers-ml-deep-learning-nlp-llms/"],
+ ["Python for High Schoolers: Coding Basics with Fun Projects","python-for-high-schoolers-coding-basics-with-fun-projects/"],
+ ["Prompting & AI Tools for Students: ChatGPT, Claude & Gemini","prompting-ai-tools-for-students-chatgpt-claude-gemini/"],
+ ["Data Science Basics: Spreadsheets, Charts & Stats","data-science-basics-for-teens-spreadsheets-charts-stats/"],
+ ["Cybersecurity & Online Safety for Teens","cybersecurity-online-safety-for-teens/"]]]
+];
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+var tabs=document.getElementById("tabs"),body=document.getElementById("rolebody");
+function show(i){
+  [].forEach.call(tabs.children,function(b,j){b.setAttribute("aria-selected",j===i)});
+  body.textContent="";
+  ROLES[i].s.forEach(function(sec){
+    if(sec[0])body.appendChild(el("h4",null,sec[0]));
+    var ul=el("ul");
+    sec[1].forEach(function(r){var li=el("li");li.appendChild(el("b",null,r[0]));li.appendChild(el("span",null,"→ "+r[1]));ul.appendChild(li)});
+    body.appendChild(ul);
+  });
+}
+ROLES.forEach(function(r,i){var b=el("button",null,r.n);b.type="button";b.setAttribute("role","tab");b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+var g=document.getElementById("groups");
+COURSES.forEach(function(c,i){
+  var d=el("div","group"+(c[1].length>6?" wide":""));
+  d.appendChild(el("h3",null,c[0]));
+  var ul=el("ul");
+  c[1].forEach(function(x){var li=el("li"),a=el("a",null,x[0]);a.href=U+x[1];li.appendChild(a);ul.appendChild(li)});
+  d.appendChild(ul);g.appendChild(d);
+});
+</script>
+</body>
+</html>
