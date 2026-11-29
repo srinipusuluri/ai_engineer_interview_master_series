@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-🏛️ AI Architect Interview Prep - Complete Prep Guide
+🏛️ AI Architect Interview Prep - Complete Prep Guide - 830 QA
  
 End-to-end preparation for AI architect interviews: core concepts, design patterns, and mock-interview practice.
  
@@ -53,7 +53,7 @@ Scenario-based questions for AI Solutions Architect roles: LLM platforms, RAG, c
  
 </td>
 <td width="50%" valign="top">
-🧰 Principal AI Interview Toolkit - Frameworks & Playbooks
+🧰 Principal AI Interview Toolkit - Frameworks & Playbooks - 80 secenarios
  
 A toolkit for principal-level interviews: leadership, strategy, deep-dive technical rounds, and storytelling frameworks.
  
