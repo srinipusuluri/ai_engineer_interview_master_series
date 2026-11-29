@@ -87,9 +87,9 @@ End-to-end preparation for AI architect interviews: core concepts, design patter
 ```text
  1. AI Architect Interview Prep      → build the foundations
           ↓
- 2. AI Solutions Architect (1000 Q)  → drill architecture scenarios
+ 2. AI Systems Design (1000 Q)       → practice end-to-end design
           ↓
- 3. AI Systems Design (1000 Q)       → practice end-to-end design
+ 3. AI Solutions Architect (1000 Q)  → drill architecture scenarios
           ↓
  4. Principal AI Interview Toolkit   → polish leadership & strategy
 ```
