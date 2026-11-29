@@ -139,6 +139,55 @@ Each line: **what you do** → *technique used*
  
 ---
  
+## 🎓 My Udemy Courses
+
+Practice courses that go with this series.
+
+### 🏛️ AI Architect, Systems Design & Principal
+- [AI Solution Architect Interview Questions 500+ Basic Level](https://www.udemy.com/course/ai_architecture_part_a/)
+- [AI Solution Architect Interview Questions 450 Expert Level](https://www.udemy.com/course/ai_architecture_part_b/)
+- [1000 AI System Design Interview Questions](https://www.udemy.com/course/1000-ai-system-design-interview-questions/)
+- [Principal AI Engineer & Architect Interview Q&A](https://www.udemy.com/course/principal-ai-engineer-architect-interview-qa/)
+
+### 📊 Data & AI Role Interviews
+- [AI/ML Engineer Interview Mastery: 1000+ Practice Questions](https://www.udemy.com/course/aiml-engineer-interview-mastery-1000-practice-questions/)
+- [Data Architect Interview Mastery: 1000+ Practice Questions](https://www.udemy.com/course/data-architect-interview-mastery-1000-practice-questions/)
+- [Data Engineer Interview Mastery: 1000+ Practice Questions](https://www.udemy.com/course/data-engineer-interview-mastery-1000-practice-questions/)
+- [Data Scientist Interview Mastery: 1000+ Practice Questions](https://www.udemy.com/course/data-scientist-interview-mastery-1000-practice-questions/)
+- [Data Analyst Interview Mastery: 1000+ Practice Questions](https://www.udemy.com/course/data-analyst-interview-mastery-1000-practice-questions/)
+- [1500+ Data & AI FAANG Interview Questions](https://www.udemy.com/course/1500-data-ai-faang-interview-questions/)
+- [AI Security Engineer Interview Mastery](https://www.udemy.com/course/ai-security-engineer-interview-mastery/)
+- [AI Product Manager Interview Mastery](https://www.udemy.com/course/ai-product-manager-interview-mastery/)
+
+### 🏢 Company-Specific Prep
+- [Amazon AI Interview Mastery: 360+ Practice Questions](https://www.udemy.com/course/amazon-ai-interview-mastery-360-practice-questions/)
+- [Google AI/ML Interview Mastery: 360+ Practice Questions](https://www.udemy.com/course/google-aiml-interview-mastery-360-practice-questions/)
+- [OpenAI Interview Prep: 100 Practice Q&A for All Roles](https://www.udemy.com/course/openai-interview-prep-100-practice-qa-for-all-roles/)
+- [Anthropic Interview Prep: 100 Practice Q&A for All Roles](https://www.udemy.com/course/anthropic-interview-prep-100-practice-qa-for-all-roles/)
+- [NVIDIA Interview Prep: 100 Practice Q&A for All Roles](https://www.udemy.com/course/nvidia-interview-prep-100-practice-qa-for-all-roles/)
+- [TCS NQT Placement Mastery: 360+ Practice Questions](https://www.udemy.com/course/tcs-nqt-placement-mastery-360-practice-questions-mock-te/)
+- [Infosys Placement Mastery: 360+ Practice Questions](https://www.udemy.com/course/infosys-placement-mastery-360-practice-questions/)
+
+### 🧠 Topic Deep-Dives
+- [MCP Interview Questions: 100 Practice Questions & Answers](https://www.udemy.com/course/mcp-interview-questions-100-practice-questions-answers/)
+- [RAG Interview Questions: 100 Practice Questions & Answers](https://www.udemy.com/course/rag-interview-questions-100-practice-questions-answers/)
+- [Machine Learning Basics: 100 Practice Questions & Answers](https://www.udemy.com/course/machine-learning-basics-100-practice-questions-answers/)
+
+### 🤖 Claude Certification Practice
+- [Claude Certified Associate Foundations (CCAO-F) - Practice](https://www.udemy.com/course/claude-certified-associate-foundations-ccao-f/)
+- [Claude Certified Developer Foundations (CCDV-F) - Practice](https://www.udemy.com/course/claude-certified-developer-foundations-ccdv-f-f/)
+- [Claude Certified Architect – Foundations (CCAR-F) - Practice](https://www.udemy.com/course/claude-certified-architect-foundations-ccar-f-u/)
+- [Claude Certified Architect Professional (CCAP-P) - Practice](https://www.udemy.com/course/claude-certified-architect-professional-ccap-p/)
+
+### 🎒 For Students & Teens
+- [AI for High Schoolers: ML, Deep Learning, NLP & LLMs](https://www.udemy.com/course/ai-for-high-schoolers-ml-deep-learning-nlp-llms/)
+- [Python for High Schoolers: Coding Basics with Fun Projects](https://www.udemy.com/course/python-for-high-schoolers-coding-basics-with-fun-projects/)
+- [Prompting & AI Tools for Students: ChatGPT, Claude & Gemini](https://www.udemy.com/course/prompting-ai-tools-for-students-chatgpt-claude-gemini/)
+- [Data Science Basics: Spreadsheets, Charts & Stats](https://www.udemy.com/course/data-science-basics-for-teens-spreadsheets-charts-stats/)
+- [Cybersecurity & Online Safety for Teens](https://www.udemy.com/course/cybersecurity-online-safety-for-teens/)
+
+---
+
 ## 👤 About the Author
  
 **Srini Pusuluri**: Senior Salesforce Architect and AI/CRM specialist.
