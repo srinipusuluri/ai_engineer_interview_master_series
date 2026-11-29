@@ -18,6 +18,32 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+### 🏛️ AI Architect Interview Prep
+**Complete Prep Guide**
+ 
+End-to-end preparation for AI architect interviews: core concepts, design patterns, and mock-interview practice.
+ 
+![Level](https://img.shields.io/badge/Level-Architect-blue?style=flat-square)
+![Track](https://img.shields.io/badge/Track-Prep%20Guide-blue?style=flat-square)
+ 
+<a href="https://srinipusuluri.github.io/ai_architect_interview_prep/"><img src="https://img.shields.io/badge/Open%20Prep%20Guide%20→-cf222e?style=for-the-badge" alt="Open Prep Guide"/></a>
+ 
+</td>
+<td width="50%" valign="top">
+### 🧩 AI Systems Design
+**1000 Interview Questions**
+ 
+System design questions for AI and ML systems: inference serving, pipelines, agents, evaluation, scaling and reliability.
+ 
+![Questions](https://img.shields.io/badge/1000-Questions-orange?style=flat-square)
+![Track](https://img.shields.io/badge/Track-System%20Design-blue?style=flat-square)
+ 
+<a href="https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/"><img src="https://img.shields.io/badge/Open%20Questions%20→-1a7f37?style=for-the-badge" alt="Open Questions"/></a>
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 ### 🏗️ AI Solutions Architect
 **1000 Questions**
  
@@ -42,32 +68,6 @@ A toolkit for principal-level interviews: leadership, strategy, deep-dive techni
  
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-### 🧩 AI Systems Design
-**1000 Interview Questions**
- 
-System design questions for AI and ML systems: inference serving, pipelines, agents, evaluation, scaling and reliability.
- 
-![Questions](https://img.shields.io/badge/1000-Questions-orange?style=flat-square)
-![Track](https://img.shields.io/badge/Track-System%20Design-blue?style=flat-square)
- 
-<a href="https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/"><img src="https://img.shields.io/badge/Open%20Questions%20→-1a7f37?style=for-the-badge" alt="Open Questions"/></a>
- 
-</td>
-<td width="50%" valign="top">
-### 🏛️ AI Architect Interview Prep
-**Complete Prep Guide**
- 
-End-to-end preparation for AI architect interviews: core concepts, design patterns, and mock-interview practice.
- 
-![Level](https://img.shields.io/badge/Level-Architect-blue?style=flat-square)
-![Track](https://img.shields.io/badge/Track-Prep%20Guide-blue?style=flat-square)
- 
-<a href="https://srinipusuluri.github.io/ai_architect_interview_prep/"><img src="https://img.shields.io/badge/Open%20Prep%20Guide%20→-cf222e?style=for-the-badge" alt="Open Prep Guide"/></a>
- 
-</td>
-</tr>
 </table>
 ---
  
@@ -75,10 +75,10 @@ End-to-end preparation for AI architect interviews: core concepts, design patter
  
 | # | Resource | Focus | Link |
 |---|----------|-------|------|
-| 1 | 🏗️ AI Solutions Architect: 1000 Questions | Architecture scenarios | [Open](https://srinipusuluri.github.io/ai-solutions-architect-1000-questions/) |
-| 2 | 🧰 Principal AI Interview Toolkit | Principal-level frameworks | [Open](https://srinipusuluri.github.io/principal_ai_interview_toolkit/) |
-| 3 | 🧩 AI Systems Design: 1000 Questions | System design | [Open](https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/) |
-| 4 | 🏛️ AI Engineer/Architect Interview Prep | End-to-end prep | [Open](https://srinipusuluri.github.io/ai_architect_interview_prep/) |
+| 1 | 🏛️ AI Engineer/Architect Interview Prep | End-to-end prep | [Open](https://srinipusuluri.github.io/ai_architect_interview_prep/) |
+| 2 | 🧩 AI Systems Design: 1000 Questions | System design | [Open](https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/) |
+| 3 | 🏗️ AI Solutions Architect: 1000 Questions | Architecture scenarios | [Open](https://srinipusuluri.github.io/ai-solutions-architect-1000-questions/) |
+| 4 | 🧰 Principal AI Interview Toolkit | Principal-level frameworks | [Open](https://srinipusuluri.github.io/principal_ai_interview_toolkit/) |
  
 ---
  
