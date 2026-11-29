@@ -78,7 +78,7 @@ End-to-end preparation for AI architect interviews: core concepts, design patter
 | 1 | 🏗️ AI Solutions Architect: 1000 Questions | Architecture scenarios | [Open](https://srinipusuluri.github.io/ai-solutions-architect-1000-questions/) |
 | 2 | 🧰 Principal AI Interview Toolkit | Principal-level frameworks | [Open](https://srinipusuluri.github.io/principal_ai_interview_toolkit/) |
 | 3 | 🧩 AI Systems Design: 1000 Questions | System design | [Open](https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/) |
-| 4 | 🏛️ AI Architect Interview Prep | End-to-end prep | [Open](https://srinipusuluri.github.io/ai_architect_interview_prep/) |
+| 4 | 🏛️ AI Engineer/Architect Interview Prep | End-to-end prep | [Open](https://srinipusuluri.github.io/ai_architect_interview_prep/) |
  
 ---
  
