@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-🏛️ AI Architect Interview Prep - Complete Prep Guide - 830 QA
+🏛️ AI Engineer/Architect Interview Prep - Complete Prep Guide - 830 QA
  
 End-to-end preparation for AI architect interviews: core concepts, design patterns, and mock-interview practice.
  
