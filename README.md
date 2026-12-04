@@ -1,5 +1,7 @@
 <div align="center">
 # 🎯 AI Engineer Interview Master Series
+
+**🌐 Live site:** https://srinipusuluri.github.io/ai_engineer_interview_master_series/
  
 ### Your one-stop hub for AI interview preparation: architecture, system design, and principal-level toolkits
  
@@ -197,4 +199,9 @@ Practice courses that go with this series.
 ⭐ **If this helps you, give the repo a star!** ⭐
  
 </div>
- 
+
+---
+
+## 📬 Connect with me
+
+Suggestions, questions or job opportunities? Reach me on LinkedIn: **[Srinivasa Pusuluri](https://www.linkedin.com/in/pusulurisrinivasa/)**
